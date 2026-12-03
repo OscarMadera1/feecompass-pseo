@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FeeCompass Quick Calculator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top-bar">
+    <a href="https://feecompass.netlify.app/" target="_blank" rel="noopener" class="brand">
+      🧭 Fee<span>Compass</span>
+    </a>
+    <button type="button" id="lang-btn" class="lang-btn">ES / EN</button>
+  </header>
+
+  <main class="container">
+    <form id="ext-calc-form">
+      <div class="row-2">
+        <div class="field">
+          <label for="platform-select" id="lbl-platform">Platform</label>
+          <select id="platform-select" name="platform"></select>
+        </div>
+        <div class="field">
+          <label for="country-select" id="lbl-country">Market / Tax</label>
+          <select id="country-select" name="country"></select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="amount-input" id="lbl-amount">Sale / Invoice Amount</label>
+        <input type="text" id="amount-input" name="amount" inputmode="decimal"
+               autocorrect="off" autocapitalize="off" spellcheck="false" value="100">
+      </div>
+
+      <fieldset class="scope-box">
+        <legend id="lbl-scope">Transaction Type</legend>
+        <div class="radio-row">
+          <label class="radio-pill">
+            <input type="radio" name="scope" value="domestic" checked>
+            <span id="lbl-dom">Domestic</span>
+          </label>
+          <label class="radio-pill">
+            <input type="radio" name="scope" value="intl">
+            <span id="lbl-intl">International (+FX)</span>
+          </label>
+        </div>
+      </fieldset>
+    </form>
+
+    <section class="results-card" aria-live="polite">
+      <div class="net-box">
+        <span class="net-label" id="lbl-net">Net Payout You Receive</span>
+        <strong class="net-value" id="out-net">$0.00</strong>
+      </div>
+
+      <ul class="breakdown">
+        <li>
+          <span id="lbl-fee">Platform Fee:</span>
+          <strong id="out-fee">-$0.00</strong>
+        </li>
+        <li>
+          <span id="lbl-tax">Local Tax on Fee:</span>
+          <strong id="out-tax">-$0.00</strong>
+        </li>
+        <li class="reverse-row">
+          <span id="lbl-reverse">💡 Charge for 100% Net:</span>
+          <strong id="out-reverse">$0.00</strong>
+        </li>
+      </ul>
+    </section>
+
+    <div class="cta-stack">
+      <a id="cta-pro" href="https://omaderan.gumroad.com/l/tblos?wanted=true" target="_blank" rel="noopener" class="btn-pro">
+        📊 Download Pro Excel + Notion Pack ($9) →
+      </a>
+      <a id="cta-web" href="https://feecompass.netlify.app/" target="_blank" rel="noopener" class="btn-web">
+        Open Full Breakdown Table on Web ↗
+      </a>
+    </div>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

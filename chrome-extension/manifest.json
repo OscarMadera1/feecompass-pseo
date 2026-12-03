@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FeeCompass: Stripe, PayPal, Shopify & Freelance Fee Calculator",
+  "short_name": "FeeCompass",
+  "version": "1.0.0",
+  "description": "Instant payment gateway, marketplace & VAT/IVA reverse fee calculator (Stripe, PayPal, Shopify, Upwork, Etsy, Amazon FBA, Hotmart).",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FeeCompass Calculator (EN / ES)"
+  }
+}

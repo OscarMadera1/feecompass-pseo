@@ -1,0 +1,33 @@
+name: Weekly pSEO Auto-Expand & Deploy
+
+on:
+  schedule:
+    # Runs automatically every Monday at 09:00 UTC
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  expand-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Auto-Expand & Rebuild Static Pages
+        run: npm run expand
+
+      - name: Commit updated catalog for Vercel/Cloudflare auto-deploy
+        run: |
+          git config user.name "FeeCompass AutoBot"
+          git config user.email "bot@feecompass.io"
+          git add data/catalog.json
+          git diff --staged --quiet || git commit -m "chore(pseo): weekly automated calculator expansion"
+          git push

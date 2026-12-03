@@ -1,0 +1,12 @@
+{
+  "name": "feecompass-pseo",
+  "version": "1.0.0",
+  "description": "Bilingual Programmatic SEO Hub for E-Commerce, Marketplace & Freelance Fee/Tax Calculators",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/ping-search-engines.mjs",
+    "expand": "node scripts/auto-expand.mjs && npm run build && node scripts/ping-search-engines.mjs --ping",
+    "ping": "node scripts/ping-search-engines.mjs --ping",
+    "serve": "npx serve dist -l 4173"
+  }
+}
