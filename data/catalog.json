@@ -65,8 +65,8 @@
       "recommendedAffiliate": "wise",
       "domesticRate": 2.9,
       "internationalBonusRate": 1.5,
-      "fxConversionRate": 1.0,
-      "fixedFeeUSD": 0.30,
+      "fxConversionRate": 1,
+      "fixedFeeUSD": 0.3,
       "description": {
         "en": "Stripe charges a standard card processing fee plus an additional cross-border and currency conversion surcharge when billing international customers.",
         "es": "Stripe cobra una comisión base por procesamiento de tarjeta más un recargo por tarjetas internacionales y conversión de divisas cuando cobras a clientes en el extranjero."
@@ -79,7 +79,7 @@
       "recommendedAffiliate": "wise",
       "domesticRate": 3.49,
       "internationalBonusRate": 1.5,
-      "fxConversionRate": 3.0,
+      "fxConversionRate": 3,
       "fixedFeeUSD": 0.49,
       "description": {
         "en": "PayPal commercial transactions include a base percentage fee, fixed country fee, cross-border surcharge, and a currency spread when withdrawing to local currency.",
@@ -92,9 +92,9 @@
       "category": "ecommerce",
       "recommendedAffiliate": "wise",
       "domesticRate": 2.9,
-      "internationalBonusRate": 2.0,
+      "internationalBonusRate": 2,
       "fxConversionRate": 1.5,
-      "fixedFeeUSD": 0.30,
+      "fixedFeeUSD": 0.3,
       "description": {
         "en": "Shopify Payments processes domestic cards at competitive rates, while third-party gateways or cross-border sales incur additional currency conversion and transaction fees.",
         "es": "Shopify Payments procesa tarjetas locales con tarifas competitivas, mientras que las ventas internacionales o pasarelas externas suman comisiones por conversión de moneda."
@@ -106,8 +106,8 @@
       "category": "marketplace",
       "recommendedAffiliate": "shopify",
       "domesticRate": 3.49,
-      "internationalBonusRate": 1.0,
-      "fxConversionRate": 0.0,
+      "internationalBonusRate": 1,
+      "fxConversionRate": 0,
       "fixedFeeUSD": 0.25,
       "description": {
         "en": "Mercado Pago applies variable accreditation fees depending on payout speed (instant vs. 14/30 days) alongside local tax withholdings.",
@@ -120,7 +120,7 @@
       "category": "marketplace",
       "recommendedAffiliate": "shopify",
       "domesticRate": 6.5,
-      "internationalBonusRate": 3.0,
+      "internationalBonusRate": 3,
       "fxConversionRate": 2.5,
       "fixedFeeUSD": 0.45,
       "description": {
@@ -133,8 +133,8 @@
       "name": "Amazon Seller / FBA",
       "category": "marketplace",
       "recommendedAffiliate": "shopify",
-      "domesticRate": 15.0,
-      "internationalBonusRate": 2.0,
+      "domesticRate": 15,
+      "internationalBonusRate": 2,
       "fxConversionRate": 1.5,
       "fixedFeeUSD": 0.99,
       "description": {
@@ -147,9 +147,9 @@
       "name": "Upwork",
       "category": "freelance",
       "recommendedAffiliate": "deel",
-      "domesticRate": 10.0,
-      "internationalBonusRate": 0.0,
-      "fxConversionRate": 1.0,
+      "domesticRate": 10,
+      "internationalBonusRate": 0,
+      "fxConversionRate": 1,
       "fixedFeeUSD": 0.99,
       "description": {
         "en": "Upwork charges a flat 10% freelancer service fee on all contracts, plus withdrawal fees ($0.99 ACH or up to $30 wire) and currency conversion spreads.",
@@ -161,10 +161,10 @@
       "name": "Fiverr",
       "category": "freelance",
       "recommendedAffiliate": "deel",
-      "domesticRate": 20.0,
-      "internationalBonusRate": 0.0,
-      "fxConversionRate": 2.0,
-      "fixedFeeUSD": 1.00,
+      "domesticRate": 20,
+      "internationalBonusRate": 0,
+      "fxConversionRate": 2,
+      "fixedFeeUSD": 1,
       "description": {
         "en": "Fiverr deducts a standard 20% commission across all orders and tips, alongside payout provider fees when withdrawing earnings.",
         "es": "Fiverr descuenta un 20% de comisión sobre todos los pedidos y propinas, además de los costos del método de retiro que elijas."
@@ -175,10 +175,10 @@
       "name": "Patreon",
       "category": "creator",
       "recommendedAffiliate": "wise",
-      "domesticRate": 8.0,
+      "domesticRate": 8,
       "internationalBonusRate": 2.9,
       "fxConversionRate": 1.5,
-      "fixedFeeUSD": 0.30,
+      "fixedFeeUSD": 0.3,
       "description": {
         "en": "Patreon charges an 8% platform fee on creator memberships plus payment processing fees (2.9% + $0.30) and payout fees.",
         "es": "Patreon cobra un 8% de comisión de plataforma sobre las membresías más la comisión de procesamiento de pago (2.9% + $0.30) y retiro."
@@ -189,10 +189,10 @@
       "name": "Gumroad",
       "category": "creator",
       "recommendedAffiliate": "shopify",
-      "domesticRate": 10.0,
+      "domesticRate": 10,
       "internationalBonusRate": 2.9,
-      "fxConversionRate": 1.0,
-      "fixedFeeUSD": 0.80,
+      "fxConversionRate": 1,
+      "fixedFeeUSD": 0.8,
       "description": {
         "en": "Gumroad charges a flat 10% + $0.50 fee per digital sale, plus credit card or PayPal processing fees (2.9% + $0.30).",
         "es": "Gumroad cobra un 10% fijo + $0.50 USD por cada venta digital, además de las comisiones del procesador de tarjeta o PayPal (2.9% + $0.30)."
@@ -203,10 +203,10 @@
       "name": "Lemon Squeezy",
       "category": "creator",
       "recommendedAffiliate": "wise",
-      "domesticRate": 5.0,
+      "domesticRate": 5,
       "internationalBonusRate": 1.5,
-      "fxConversionRate": 1.0,
-      "fixedFeeUSD": 0.50,
+      "fxConversionRate": 1,
+      "fixedFeeUSD": 0.5,
       "description": {
         "en": "As a Merchant of Record, Lemon Squeezy charges 5% + $0.50 per transaction and automatically handles global VAT/GST tax compliance.",
         "es": "Como Merchant of Record, Lemon Squeezy cobra 5% + $0.50 USD por transacción y gestiona automáticamente los impuestos globales (IVA/VAT)."
@@ -218,115 +218,205 @@
       "category": "creator",
       "recommendedAffiliate": "shopify",
       "domesticRate": 9.9,
-      "internationalBonusRate": 0.0,
+      "internationalBonusRate": 0,
       "fxConversionRate": 1.5,
-      "fixedFeeUSD": 0.50,
+      "fixedFeeUSD": 0.5,
       "description": {
         "en": "Hotmart charges 9.9% + $0.50 per digital course or infoproduct sale, with localized payment methods across Latin America and Europe.",
         "es": "Hotmart cobra un 9.9% + $0.50 USD por cada venta de curso o infoproducto digital, ofreciendo métodos de pago locales en Latinoamérica y Europa."
+      }
+    },
+    {
+      "id": "wise",
+      "name": "Wise Business",
+      "category": "payment_gateway",
+      "recommendedAffiliate": "wise",
+      "domesticRate": 0.65,
+      "internationalBonusRate": 0.45,
+      "fxConversionRate": 0,
+      "fixedFeeUSD": 0.25,
+      "description": {
+        "en": "Wise uses the real mid-market exchange rate and charges a transparent low percentage fee starting around 0.45%–0.65%.",
+        "es": "Wise utiliza el tipo de cambio real del mercado medio y aplica una comisión transparente desde 0.45%–0.65%."
       }
     }
   ],
   "countries": [
     {
       "id": "us",
-      "name": { "en": "United States", "es": "Estados Unidos" },
+      "name": {
+        "en": "United States",
+        "es": "Estados Unidos"
+      },
       "currency": "USD",
       "symbol": "$",
-      "fxToUSD": 1.0,
-      "taxName": { "en": "Sales Tax (Avg)", "es": "Sales Tax (Prom.)" },
+      "fxToUSD": 1,
+      "taxName": {
+        "en": "Sales Tax (Avg)",
+        "es": "Sales Tax (Prom.)"
+      },
       "taxRate": 7.25,
       "flag": "🇺🇸"
     },
     {
       "id": "mx",
-      "name": { "en": "Mexico", "es": "México" },
+      "name": {
+        "en": "Mexico",
+        "es": "México"
+      },
       "currency": "MXN",
       "symbol": "$",
       "fxToUSD": 19.5,
-      "taxName": { "en": "IVA (VAT)", "es": "IVA" },
-      "taxRate": 16.0,
+      "taxName": {
+        "en": "IVA (VAT)",
+        "es": "IVA"
+      },
+      "taxRate": 16,
       "flag": "🇲🇽"
     },
     {
       "id": "es",
-      "name": { "en": "Spain", "es": "España" },
+      "name": {
+        "en": "Spain",
+        "es": "España"
+      },
       "currency": "EUR",
       "symbol": "€",
       "fxToUSD": 0.92,
-      "taxName": { "en": "IVA (VAT)", "es": "IVA" },
-      "taxRate": 21.0,
+      "taxName": {
+        "en": "IVA (VAT)",
+        "es": "IVA"
+      },
+      "taxRate": 21,
       "flag": "🇪🇸"
     },
     {
       "id": "co",
-      "name": { "en": "Colombia", "es": "Colombia" },
+      "name": {
+        "en": "Colombia",
+        "es": "Colombia"
+      },
       "currency": "COP",
       "symbol": "$",
-      "fxToUSD": 4150.0,
-      "taxName": { "en": "IVA (VAT)", "es": "IVA" },
-      "taxRate": 19.0,
+      "fxToUSD": 4150,
+      "taxName": {
+        "en": "IVA (VAT)",
+        "es": "IVA"
+      },
+      "taxRate": 19,
       "flag": "🇨🇴"
     },
     {
       "id": "ar",
-      "name": { "en": "Argentina", "es": "Argentina" },
+      "name": {
+        "en": "Argentina",
+        "es": "Argentina"
+      },
       "currency": "ARS",
       "symbol": "$",
-      "fxToUSD": 1050.0,
-      "taxName": { "en": "IVA (VAT)", "es": "IVA" },
-      "taxRate": 21.0,
+      "fxToUSD": 1050,
+      "taxName": {
+        "en": "IVA (VAT)",
+        "es": "IVA"
+      },
+      "taxRate": 21,
       "flag": "🇦🇷"
     },
     {
       "id": "cl",
-      "name": { "en": "Chile", "es": "Chile" },
+      "name": {
+        "en": "Chile",
+        "es": "Chile"
+      },
       "currency": "CLP",
       "symbol": "$",
-      "fxToUSD": 940.0,
-      "taxName": { "en": "IVA (VAT)", "es": "IVA" },
-      "taxRate": 19.0,
+      "fxToUSD": 940,
+      "taxName": {
+        "en": "IVA (VAT)",
+        "es": "IVA"
+      },
+      "taxRate": 19,
       "flag": "🇨🇱"
     },
     {
       "id": "pe",
-      "name": { "en": "Peru", "es": "Perú" },
+      "name": {
+        "en": "Peru",
+        "es": "Perú"
+      },
       "currency": "PEN",
       "symbol": "S/",
       "fxToUSD": 3.75,
-      "taxName": { "en": "IGV (VAT)", "es": "IGV" },
-      "taxRate": 18.0,
+      "taxName": {
+        "en": "IGV (VAT)",
+        "es": "IGV"
+      },
+      "taxRate": 18,
       "flag": "🇵🇪"
     },
     {
       "id": "uk",
-      "name": { "en": "United Kingdom", "es": "Reino Unido" },
+      "name": {
+        "en": "United Kingdom",
+        "es": "Reino Unido"
+      },
       "currency": "GBP",
       "symbol": "£",
       "fxToUSD": 0.78,
-      "taxName": { "en": "VAT", "es": "VAT (IVA)" },
-      "taxRate": 20.0,
+      "taxName": {
+        "en": "VAT",
+        "es": "VAT (IVA)"
+      },
+      "taxRate": 20,
       "flag": "🇬🇧"
     },
     {
       "id": "ca",
-      "name": { "en": "Canada", "es": "Canadá" },
+      "name": {
+        "en": "Canada",
+        "es": "Canadá"
+      },
       "currency": "CAD",
       "symbol": "CA$",
       "fxToUSD": 1.38,
-      "taxName": { "en": "GST/HST", "es": "GST/HST" },
-      "taxRate": 13.0,
+      "taxName": {
+        "en": "GST/HST",
+        "es": "GST/HST"
+      },
+      "taxRate": 13,
       "flag": "🇨🇦"
     },
     {
       "id": "br",
-      "name": { "en": "Brazil", "es": "Brasil" },
+      "name": {
+        "en": "Brazil",
+        "es": "Brasil"
+      },
       "currency": "BRL",
       "symbol": "R$",
       "fxToUSD": 5.65,
-      "taxName": { "en": "ISS / ICMS (Avg)", "es": "ISS / ICMS (Prom.)" },
-      "taxRate": 17.0,
+      "taxName": {
+        "en": "ISS / ICMS (Avg)",
+        "es": "ISS / ICMS (Prom.)"
+      },
+      "taxRate": 17,
       "flag": "🇧🇷"
+    },
+    {
+      "id": "de",
+      "name": {
+        "en": "Germany",
+        "es": "Alemania"
+      },
+      "currency": "EUR",
+      "symbol": "€",
+      "fxToUSD": 0.92,
+      "taxName": {
+        "en": "MwSt (VAT)",
+        "es": "IVA (MwSt)"
+      },
+      "taxRate": 19,
+      "flag": "🇩🇪"
     }
   ]
 }
