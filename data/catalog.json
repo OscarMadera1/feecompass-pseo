@@ -239,6 +239,20 @@
         "en": "Wise uses the real mid-market exchange rate and charges a transparent low percentage fee starting around 0.45%–0.65%.",
         "es": "Wise utiliza el tipo de cambio real del mercado medio y aplica una comisión transparente desde 0.45%–0.65%."
       }
+    },
+    {
+      "id": "payoneer",
+      "name": "Payoneer",
+      "category": "payment_gateway",
+      "recommendedAffiliate": "wise",
+      "domesticRate": 1,
+      "internationalBonusRate": 2,
+      "fxConversionRate": 2,
+      "fixedFeeUSD": 1.5,
+      "description": {
+        "en": "Payoneer charges up to 1% for USD ACH payments, 3% for credit cards, and a 2% currency conversion fee upon local withdrawal.",
+        "es": "Payoneer cobra hasta 1% por pagos ACH en USD, 3% por tarjeta y un 2% por conversión de moneda al retirar a tu banco local."
+      }
     }
   ],
   "countries": [
@@ -417,6 +431,22 @@
       },
       "taxRate": 19,
       "flag": "🇩🇪"
+    },
+    {
+      "id": "au",
+      "name": {
+        "en": "Australia",
+        "es": "Australia"
+      },
+      "currency": "AUD",
+      "symbol": "A$",
+      "fxToUSD": 1.52,
+      "taxName": {
+        "en": "GST",
+        "es": "GST"
+      },
+      "taxRate": 10,
+      "flag": "🇦🇺"
     }
   ]
 }
