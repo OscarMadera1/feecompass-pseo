@@ -253,6 +253,20 @@
         "en": "Payoneer charges up to 1% for USD ACH payments, 3% for credit cards, and a 2% currency conversion fee upon local withdrawal.",
         "es": "Payoneer cobra hasta 1% por pagos ACH en USD, 3% por tarjeta y un 2% por conversión de moneda al retirar a tu banco local."
       }
+    },
+    {
+      "id": "tiktok-shop",
+      "name": "TikTok Shop",
+      "category": "marketplace",
+      "recommendedAffiliate": "shopify",
+      "domesticRate": 8,
+      "internationalBonusRate": 1.5,
+      "fxConversionRate": 1,
+      "fixedFeeUSD": 0.3,
+      "description": {
+        "en": "TikTok Shop charges an 8% referral fee across most product categories plus payment processing and affiliate creator commissions.",
+        "es": "TikTok Shop aplica una comisión por venta del 8% en la mayoría de categorías más gastos de procesamiento de pago."
+      }
     }
   ],
   "countries": [
@@ -447,6 +461,22 @@
       },
       "taxRate": 10,
       "flag": "🇦🇺"
+    },
+    {
+      "id": "cr",
+      "name": {
+        "en": "Costa Rica",
+        "es": "Costa Rica"
+      },
+      "currency": "CRC",
+      "symbol": "₡",
+      "fxToUSD": 515,
+      "taxName": {
+        "en": "IVA",
+        "es": "IVA"
+      },
+      "taxRate": 13,
+      "flag": "🇨🇷"
     }
   ]
 }
