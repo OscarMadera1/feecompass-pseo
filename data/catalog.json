@@ -267,6 +267,20 @@
         "en": "TikTok Shop charges an 8% referral fee across most product categories plus payment processing and affiliate creator commissions.",
         "es": "TikTok Shop aplica una comisión por venta del 8% en la mayoría de categorías más gastos de procesamiento de pago."
       }
+    },
+    {
+      "id": "deel-contractor",
+      "name": "Deel Contractor",
+      "category": "freelance",
+      "recommendedAffiliate": "deel",
+      "domesticRate": 0,
+      "internationalBonusRate": 0.75,
+      "fxConversionRate": 0.5,
+      "fixedFeeUSD": 0,
+      "description": {
+        "en": "Deel allows contractors to invoice international clients with zero platform fee on ACH/SEPA transfers and low FX spreads.",
+        "es": "Deel permite a freelancers facturar a clientes globales sin comisión en transferencias locales y con bajo diferencial cambiario."
+      }
     }
   ],
   "countries": [
